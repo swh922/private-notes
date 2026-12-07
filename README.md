@@ -1,4 +1,4 @@
-# Private Notes 
+# Private Notes
 
 一个部署在 Cloudflare Workers + D1 上的私人文本笔记应用。
 
