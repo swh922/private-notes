@@ -34,7 +34,7 @@
 		{
 			"binding": "DB",
 			"database_name": "private-notes-db",
-			"database_id": "ec186733-7a93-4ed7-8bb1-b2e0f58d56b6",
+			"database_id": "65130c29-9322-4505-91ef-01fb76bc7ff1",
 			"migrations_dir": "migrations",
 			"migrations_table": "d1_migrations"
 		}
